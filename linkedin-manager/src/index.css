@@ -1,0 +1,61 @@
+:root {
+  --bg: #f7f6f3;
+  --surface: #ffffff;
+  --ink: #1c1b19;
+  --muted: #6b6862;
+  --line: #e3e0d9;
+  --accent: #0a66c2;
+  --accent-ink: #ffffff;
+  --radius: 10px;
+  --idea: #9b8cf2;
+  --draft: #f2b84b;
+  --ready: #38a3a5;
+  --posted: #4caf6e;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15161a;
+    --surface: #1e2025;
+    --ink: #f1efe9;
+    --muted: #9a978f;
+    --line: #33353b;
+    --accent: #4c9eeb;
+    --accent-ink: #0b0c0e;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Hanken Grotesk", sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+textarea,
+input {
+  font-family: inherit;
+}
+
+a {
+  color: var(--accent);
+}
