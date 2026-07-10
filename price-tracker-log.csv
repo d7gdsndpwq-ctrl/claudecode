@@ -1,2 +1,5 @@
-timestamp_utc,product,price_aud,in_stock,notified
-2026-07-06T10:43:28Z,CoZee Mattress Plus,99.00,false,false
+timestamp_utc,product,price_aud,in_stock,notified,status
+2026-07-06T10:43:28Z,CoZee Mattress Plus,99.00,false,false,ok
+2026-07-09T08:05:56Z,CoZee Mattress Plus,,,false,fetch_failed: unknown (no log recorded by trigger run)
+2026-07-10T08:07:45Z,CoZee Mattress Plus,,,false,fetch_failed: HTTP 429 rate limited (no log recorded by trigger run)
+2026-07-10T08:32:00Z,CoZee Mattress Plus,99.00,false,false,ok
